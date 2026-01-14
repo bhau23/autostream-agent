@@ -1,0 +1,59 @@
+{
+    "company_info": {
+        "name": "AutoStream",
+        "tagline": "Automated video editing tools for content creators",
+        "description": "AutoStream is a SaaS platform that provides AI-powered automated video editing tools designed specifically for content creators on YouTube, Instagram, TikTok, and other platforms."
+    },
+    "pricing_plans": [
+        {
+            "name": "Basic Plan",
+            "price": "$29/month",
+            "features": [
+                "10 videos/month",
+                "720p resolution",
+                "Basic templates",
+                "Email support",
+                "5GB cloud storage"
+            ],
+            "best_for": "Beginners and hobbyist creators"
+        },
+        {
+            "name": "Pro Plan",
+            "price": "$79/month",
+            "features": [
+                "Unlimited videos",
+                "4K resolution",
+                "AI captions",
+                "Advanced templates",
+                "24/7 priority support",
+                "50GB cloud storage",
+                "Custom branding",
+                "Analytics dashboard"
+            ],
+            "best_for": "Professional creators and growing channels"
+        }
+    ],
+    "company_policies": {
+        "refund_policy": "No refunds after 7 days of purchase. Full refund available within 7 days if not satisfied.",
+        "support": {
+            "basic_plan": "Email support with 24-48 hour response time",
+            "pro_plan": "24/7 priority support via chat and email"
+        },
+        "free_trial": "7-day free trial available for new users on any plan",
+        "cancellation": "Cancel anytime. No long-term contracts required."
+    },
+    "faq": [
+        {
+            "question": "What video formats does AutoStream support?",
+            "answer": "AutoStream supports MP4, MOV, AVI, and WebM formats for both input and output."
+        },
+        {
+            "question": "Can I upgrade my plan anytime?",
+            "answer": "Yes, you can upgrade from Basic to Pro anytime. The price difference will be prorated."
+        },
+        {
+            "question": "Does AutoStream have a mobile app?",
+            "answer": "Currently, AutoStream is web-based. A mobile app is planned for Q2 2026."
+        }
+    ]
+}
